@@ -309,3 +309,5 @@ TSWLatexianTemp*
 TeX_Outputs/.DS_Store
 */.DS_Store
 *.DS_Store
+## CI build directory (see the reusable workflow in Lecture-Notes-Template-2026)
+TeX_Outputs_CI/
